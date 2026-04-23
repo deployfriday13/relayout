@@ -1,0 +1,7 @@
+[meta]
+id = "en_ru"
+layouts = ["en", "ru"]
+
+[mappings]
+en = "qwertyuiop[]asdfghjkl;'zxcvbnm,./"
+ru = "йцукенгшщзхъфывапролджэячсмитьбю/"
