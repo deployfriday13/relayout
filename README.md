@@ -80,7 +80,7 @@ fix("...", layout_id="ua_ru")
 
 | ID | Languages |
 |---|---|
-| `en_ru` | English ↔ Russian (QWERTY / JCUKEN) |
+| `en_ru` | English ↔ Russian (QWERTY / ЙЦУКЕН) |
 
 ## How it works
 
