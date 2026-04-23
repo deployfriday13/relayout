@@ -92,7 +92,7 @@ Each layout is defined as a `.toml` file with two parallel strings — one per k
 ## Development
 
 ```sh
-git clone https://github.com/yourusername/relayout
+git clone https://github.com/deployfriday13/relayout
 cd relayout
 uv sync
 uv run pytest
@@ -100,4 +100,4 @@ uv run pytest
 
 ## License
 
-AGPL-3.0
+[AGPL-3.0](LICENSE)
