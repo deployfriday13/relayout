@@ -1,0 +1,8 @@
+[meta]
+id = "test_ab"
+name = "Test A/B"
+layouts = ["a_side", "b_side"]
+
+[mappings]
+a_side = "qwerty"
+b_side = "йцукен"
