@@ -44,9 +44,9 @@ class LayoutMap:
         )
 
 
+    def layout_id_a(self) -> str:
+        return self.layout_ids[0]
 
 
-    def layout_id_a(self) -> str: ...
-
-
-    def layout_id_b(self) -> str: ...
+    def layout_id_b(self) -> str:
+        return self.layout_ids[1]
